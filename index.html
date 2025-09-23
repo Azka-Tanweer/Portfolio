@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <img src="portfolio-logo.png">
+            <ul class="nav-links">
+                <li><a href="#Home">Home</a></li>
+                <li><a href="#About">About</a></li>
+                <li><a href="#Services">Services</a></li>
+                <li><a href="#Skills">Skills</a></li>
+                <li><a href="#Projects">Projects</a></li>
+                <li><a href="#Education">Education</a></li>
+                <li><a href="#Contact">Contact</a></li>
+            </ul>
+            <button class="get-started"><a href="#Contact">Get Started</a></button>
+
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+    <section class="About" id="About">
+        <h1>Hi, I'm <span>Azka Tanweer</span></h1>
+        <h2>Fronted Developer | Computer Scientist</h2>
+        <p>"I’m a passionate Web Developer currently honing my skills through an internship at DevVerse. I specialize in creating responsive, user-friendly, and visually appealing websites using HTML, CSS, JavaScript, and modern frameworks. My focus is on writing clean, maintainable code and delivering digital experiences that work seamlessly across devices."</p>
+        <div class="resume-btn"><button><a href="Azka Tanweer Resume 2025.pdf" target="_blank">My Resume</a></button></div>
+    </section>
+
+    <section class="picture">
+        <img src="pp.jpg">
+    </section>
+
+    <section class="Services" id="Services">
+        <h1>My Services</h1>
+        <p class="description">What I offer to my clients</p>
+        <div class="Services-container">
+            <div class="box box1">
+                <h3>Website Deployment & Hosting</h3>
+                <p>Deploying and managing websites on Netlify, Vercel, and cPanel hosting.</p>
+            </div>
+            <div class="box box2">
+                <h3>WooCommerce Setup</h3>
+                <p>I build online stores with smooth product management, secure payments, and a seamless shopping experience.</p>
+            </div>
+            <div class="box box3">
+                <h3>Website Maintenance & Support</h3>
+                <p>Providing ongoing updates, bug fixes, and support to keep your website running smoothly.</p>
+            </div>
+            <div class="box box4">
+                <h3>Responsive Web Design</h3>
+                <p>Mobile-friendly layouts</p>
+            </div>
+            <div class="box box5">
+                <h3>Version Control (Git & GitHub)</h3>
+                <p>Code Management</P>
+            </div>
+            <div class="box box6">
+                <h3>UI/UX Principles</h3>
+                <P>Designing User-friendly Interfaces</P>
+            </div>
+        </div>
+    </section>
+
+    <section class="skills" id="Skills">
+        <h1>My Skills</h1>
+        <p>I turn your ideas into beautiful and functional web projects with these skills.</p>
+        <div class="skills-container">
+            <div class="box box1">
+                <h3>HTML</h3>
+            </div>
+            <div class="box box2">
+                <h3>CSS</h3>
+            </div>
+            <div class="box box3">
+                <h3>JavaScript</h3>
+            </div>
+            <div class="box box4">
+                <h3>C++</h3>
+            </div>
+        </div>
+    </section>
+
+    <section class="Projects" id="Projects">
+        <h1>My Projects</h1>
+        <div class="slider">
+        <img src="UltraEdit Website SS.png" class="slide">
+        <img src="Portfolio SS.png" class="slide">
+        <img src="Payment form SS.png" class="slide">
+
+        <button class="arrow left" onclick="goPrev()">&#10094;</button>
+        <button class="arrow right" onclick="goNext()">&#10095;</button>
+        </div>
+
+        <div class="dots">
+            <span class="dot" onclick="currentSlide(0)"></span>
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+        </div>
+    </section>
+
+    <section class="Education" id="Education">
+        <h1>Education</h1>
+        <div class="Education-container">
+        <div class="box box1">
+            <h3>BS Computer Science</h3>
+            <h4>National University of Modern Languages (NUML) Islamabad</h4>
+            <h4>2025 - 2029 (In Progress)</h4>
+            <p>Currently pursuing BSCS with a strong focus on programming and Web Development</p>
+        </div>
+        <div class="box box2">
+            <h3>Intermediate(FSC Pre-Medical)</h3>
+            <h4>Punjab Group Of Colleges Islamabad</h4>
+            <h4>2021 - 2023</h4>
+            <p>Passed with 930/1100 marks with A+ Grade.</p>
+        </div>
+        <div class="box box3">
+            <h3>Matriculation(Science)</h3>
+            <h4>IMCG I-9/1 Islamabad</h4>
+            <h4>IMCG I-9/1 Islamabad</h4>
+            <h4>2019 - 2021</h4>
+            <p>Passed with 1029/1100 marks with A+ Grade.</p>
+        </div>
+        </div>
+    </section>
+    </main>
+
+    <footer class="Contact" id="Contact">
+        <div class="footer-container">
+            <div class="box box1">
+                <h1>Let's Work <span>Together!</span></h1>
+                <p>I design modern, user-friendly websites and bring ideas to life with clean, functional code. Let’s collaborate to turn your vision into a digital reality!</p>
+            </div>
+            <div class="box box2">
+                <h2>Quick Links</h2>
+                <ul class="quick-links">
+                    <li><a href="#Home">Home</a></li>
+                    <li><a href="#About">About</a></li>
+                    <li><a href="#Services">Services</a></li>
+                    <li><a href="#Skills">Skills</a></li>
+                    <li><a href="#Education">Education</a></li>
+                    <li><a href="#Contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="box box3">
+                <h2>Follow me</h2>
+                <a href="https://www.linkedin.com/in/azkatanweer/" target="_blank"><img src="Linkedin-icon.png" width="7%"></a>
+                <a href="https://github.com/Azka-Tanweer" target="_blank"><img src="github_icon.png" width="7%"></a>
+                <a href="https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox" target="_blank"><img src="gmail_icon.png" width="7%"></a>
+            </div>
+        </div>
+        <div class="copyright">
+                <p>&copy; Azka Tanweer.All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
