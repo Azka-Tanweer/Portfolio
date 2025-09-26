@@ -1,6 +1,6 @@
 const slides = document.querySelectorAll(".slide");
 const dots = document.querySelectorAll(".dot");
-var counter = 0;
+let counter = 0;
 
 slides.forEach((slide, index) => {
   slide.style.left = `${index * 100}%`;
@@ -38,16 +38,16 @@ const currentSlide = (n) => {
 };
 
 slideImage();
-const hamburger = document.querySelector('.hamburger');
-const navLinks = document.querySelector('.nav-links');
-const navItems = document.querySelectorAll('.nav-links li a');
+const hamburger = document.querySelector('.mobile-nav .hamburger');
+const mobileMenu = document.querySelector('.mobile-menu');
+const mobileLinks = document.querySelectorAll('.mobile-menu li a');
 
 hamburger.addEventListener('click', () => {
-  navLinks.classList.toggle('show');
+  mobileMenu.classList.toggle('show');
 });
 
-navItems.forEach(link => {
+mobileLinks.forEach(link => {
   link.addEventListener('click', () => {
-    navMenu.classList.remove('show');
+    mobileMenu.classList.remove('show');
   });
 });
